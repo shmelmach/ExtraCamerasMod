@@ -1,0 +1,7 @@
+D:\Games\ElectricTrains\ExtraCamerasMod\bin\Release\net472\ExtraCamerasMod.dll
+D:\Games\ElectricTrains\ExtraCamerasMod\bin\Release\net472\ExtraCamerasMod.pdb
+D:\Games\ElectricTrains\ExtraCamerasMod\obj\Release\net472\ExtraCamerasMod.csproj.AssemblyReference.cache
+D:\Games\ElectricTrains\ExtraCamerasMod\obj\Release\net472\ExtraCamerasMod.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\ElectricTrains\ExtraCamerasMod\obj\Release\net472\ExtraCamerasMod.csproj.CoreCompileInputs.cache
+D:\Games\ElectricTrains\ExtraCamerasMod\obj\Release\net472\ExtraCamerasMod.dll
+D:\Games\ElectricTrains\ExtraCamerasMod\obj\Release\net472\ExtraCamerasMod.pdb
